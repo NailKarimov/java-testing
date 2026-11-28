@@ -21,6 +21,8 @@ Click these links: opening an `.html` file in the file list shows its source cod
 API, mocking, BDD and contract tests **in Java**. They run against a Library API of our own, written on the JDK
 alone (`com.sun.net.httpserver` and a small JSON reader), so the tests have nothing to hide behind.
 
+## At a glance
+
 | | |
 | --- | --- |
 | **System under test** | own Library API (`src/main/java`): members, books looked up in an external catalogue, loans, fines |
