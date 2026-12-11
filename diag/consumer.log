@@ -121,7 +121,7 @@ SLF4J: No SLF4J providers were found.
 SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
 [INFO] Running dev.nailkarimov.library.contract.LibraryWebConsumerPactTest
-[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.926 s -- in dev.nailkarimov.library.contract.LibraryWebConsumerPactTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.964 s -- in dev.nailkarimov.library.contract.LibraryWebConsumerPactTest
 [INFO] 
 [INFO] Results:
 [INFO] 
@@ -133,6 +133,6 @@ SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  5.950 s
-[INFO] Finished at: 2026-12-10T05:07:34Z
+[INFO] Total time:  5.857 s
+[INFO] Finished at: 2026-12-11T05:07:37Z
 [INFO] ------------------------------------------------------------------------
